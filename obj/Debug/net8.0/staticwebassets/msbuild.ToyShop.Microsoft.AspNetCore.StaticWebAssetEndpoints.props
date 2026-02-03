@@ -1,0 +1,136 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/clients/create.9jimxys2ue.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\clients\create.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"9jimxys2ue"},{"Name":"integrity","Value":"sha256-VdC/ANT9flc7yOVUcjvUAuGOIjHdTLlYfuRwn4Da7lo="},{"Name":"label","Value":"_content/ToyShop/clients/create.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"4071"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022VdC/ANT9flc7yOVUcjvUAuGOIjHdTLlYfuRwn4Da7lo=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/clients/create.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\clients\create.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-VdC/ANT9flc7yOVUcjvUAuGOIjHdTLlYfuRwn4Da7lo="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"4071"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022VdC/ANT9flc7yOVUcjvUAuGOIjHdTLlYfuRwn4Da7lo=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/clients/edit.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\clients\edit.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-R8ql1vtcmvp\u002B2E1SF4o8CLhoJn50X3UFuzfgIRacp04="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"3378"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022R8ql1vtcmvp\u002B2E1SF4o8CLhoJn50X3UFuzfgIRacp04=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/clients/edit.j1pizesje4.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\clients\edit.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"j1pizesje4"},{"Name":"integrity","Value":"sha256-R8ql1vtcmvp\u002B2E1SF4o8CLhoJn50X3UFuzfgIRacp04="},{"Name":"label","Value":"_content/ToyShop/clients/edit.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"3378"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022R8ql1vtcmvp\u002B2E1SF4o8CLhoJn50X3UFuzfgIRacp04=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/clients/index.fivlsoyhmu.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\clients\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"fivlsoyhmu"},{"Name":"integrity","Value":"sha256-x\u002B7cxAxWTH5rWsif7BGyLT2MdG6W\u002Bmq3bw\u002BFa3HXcXo="},{"Name":"label","Value":"_content/ToyShop/clients/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"4883"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022x\u002B7cxAxWTH5rWsif7BGyLT2MdG6W\u002Bmq3bw\u002BFa3HXcXo=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/clients/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\clients\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-x\u002B7cxAxWTH5rWsif7BGyLT2MdG6W\u002Bmq3bw\u002BFa3HXcXo="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"4883"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022x\u002B7cxAxWTH5rWsif7BGyLT2MdG6W\u002Bmq3bw\u002BFa3HXcXo=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/index.6ys0q05aql.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"6ys0q05aql"},{"Name":"integrity","Value":"sha256-jrziIyt97KAkQrod4dQLHIJGtRbp05BznYjPE8oeTMo="},{"Name":"label","Value":"_content/ToyShop/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"5284"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022jrziIyt97KAkQrod4dQLHIJGtRbp05BznYjPE8oeTMo=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-jrziIyt97KAkQrod4dQLHIJGtRbp05BznYjPE8oeTMo="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"5284"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022jrziIyt97KAkQrod4dQLHIJGtRbp05BznYjPE8oeTMo=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/orders/create.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\orders\create.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-NTw0On6w1NaALxEJIqid3mDpH6Xh6wsPAcK9rpD0NJY="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"5142"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022NTw0On6w1NaALxEJIqid3mDpH6Xh6wsPAcK9rpD0NJY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/orders/create.nl4y8o9qhv.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\orders\create.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"nl4y8o9qhv"},{"Name":"integrity","Value":"sha256-NTw0On6w1NaALxEJIqid3mDpH6Xh6wsPAcK9rpD0NJY="},{"Name":"label","Value":"_content/ToyShop/orders/create.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"5142"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022NTw0On6w1NaALxEJIqid3mDpH6Xh6wsPAcK9rpD0NJY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/orders/index.4zbfy4l0ae.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\orders\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"4zbfy4l0ae"},{"Name":"integrity","Value":"sha256-YCxLG8bCQOJGohzY6pKblsepUa7o5s6V5Yky8A2YF4c="},{"Name":"label","Value":"_content/ToyShop/orders/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"7008"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022YCxLG8bCQOJGohzY6pKblsepUa7o5s6V5Yky8A2YF4c=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/orders/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\orders\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-YCxLG8bCQOJGohzY6pKblsepUa7o5s6V5Yky8A2YF4c="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"7008"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022YCxLG8bCQOJGohzY6pKblsepUa7o5s6V5Yky8A2YF4c=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/orders/status.c1ode90afk.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\orders\status.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"c1ode90afk"},{"Name":"integrity","Value":"sha256-EDPSMa5jvlbC6BIz3tQriRJCHB2e0b0w\u002Bdy6qkZ7vPg="},{"Name":"label","Value":"_content/ToyShop/orders/status.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"2575"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022EDPSMa5jvlbC6BIz3tQriRJCHB2e0b0w\u002Bdy6qkZ7vPg=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/orders/status.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\orders\status.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-EDPSMa5jvlbC6BIz3tQriRJCHB2e0b0w\u002Bdy6qkZ7vPg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"2575"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022EDPSMa5jvlbC6BIz3tQriRJCHB2e0b0w\u002Bdy6qkZ7vPg=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/styles.5ry9go50az.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\styles.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"5ry9go50az"},{"Name":"integrity","Value":"sha256-zyc\u002B6AtsVR/l/Dkew2g21eF5zulssFtEwdnfs7VBrZc="},{"Name":"label","Value":"_content/ToyShop/styles.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1878"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022zyc\u002B6AtsVR/l/Dkew2g21eF5zulssFtEwdnfs7VBrZc=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/styles.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\styles.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-zyc\u002B6AtsVR/l/Dkew2g21eF5zulssFtEwdnfs7VBrZc="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1878"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022zyc\u002B6AtsVR/l/Dkew2g21eF5zulssFtEwdnfs7VBrZc=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/toys/create.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\toys\create.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-7w8mIi6QFvaZ4XJVqrLQmppbvGE7rDN1W5Js81a/8J8="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"3549"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u00227w8mIi6QFvaZ4XJVqrLQmppbvGE7rDN1W5Js81a/8J8=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/toys/create.ljhxpsfmg3.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\toys\create.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ljhxpsfmg3"},{"Name":"integrity","Value":"sha256-7w8mIi6QFvaZ4XJVqrLQmppbvGE7rDN1W5Js81a/8J8="},{"Name":"label","Value":"_content/ToyShop/toys/create.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"3549"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u00227w8mIi6QFvaZ4XJVqrLQmppbvGE7rDN1W5Js81a/8J8=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/toys/edit.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\toys\edit.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-786ePjd9A5kSEW/QjitTNJkRbqY4S4uuGlGo6b5ap/w="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"3110"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022786ePjd9A5kSEW/QjitTNJkRbqY4S4uuGlGo6b5ap/w=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/toys/edit.zrwkgzvawo.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\toys\edit.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"zrwkgzvawo"},{"Name":"integrity","Value":"sha256-786ePjd9A5kSEW/QjitTNJkRbqY4S4uuGlGo6b5ap/w="},{"Name":"label","Value":"_content/ToyShop/toys/edit.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"3110"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022786ePjd9A5kSEW/QjitTNJkRbqY4S4uuGlGo6b5ap/w=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/toys/index.2lzqvswezl.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\toys\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"2lzqvswezl"},{"Name":"integrity","Value":"sha256-piWIBLT\u002B\u002BVVn6LCxDBXLRG5fJK6Mby9rpzXy3LxRQLA="},{"Name":"label","Value":"_content/ToyShop/toys/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"5221"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022piWIBLT\u002B\u002BVVn6LCxDBXLRG5fJK6Mby9rpzXy3LxRQLA=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToyShop/toys/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\toys\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-piWIBLT\u002B\u002BVVn6LCxDBXLRG5fJK6Mby9rpzXy3LxRQLA="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"5221"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022piWIBLT\u002B\u002BVVn6LCxDBXLRG5fJK6Mby9rpzXy3LxRQLA=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 14:57:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

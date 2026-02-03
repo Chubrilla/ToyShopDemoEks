@@ -1,0 +1,1155 @@
+{
+  "Version": 1,
+  "Hash": "oHNSYlYsHxqqFrfvu56fsugxqdIUnD7npUMEi48B49w=",
+  "Source": "ToyShop",
+  "BasePath": "_content/ToyShop",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ToyShop\\wwwroot",
+      "Source": "ToyShop",
+      "ContentRoot": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\",
+      "BasePath": "_content/ToyShop",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\clients\\create.html",
+      "SourceId": "ToyShop",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\",
+      "BasePath": "_content/ToyShop",
+      "RelativePath": "clients/create#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9jimxys2ue",
+      "Integrity": "VdC/ANT9flc7yOVUcjvUAuGOIjHdTLlYfuRwn4Da7lo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\clients\\create.html"
+    },
+    {
+      "Identity": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\clients\\edit.html",
+      "SourceId": "ToyShop",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\",
+      "BasePath": "_content/ToyShop",
+      "RelativePath": "clients/edit#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "j1pizesje4",
+      "Integrity": "R8ql1vtcmvp+2E1SF4o8CLhoJn50X3UFuzfgIRacp04=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\clients\\edit.html"
+    },
+    {
+      "Identity": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\clients\\index.html",
+      "SourceId": "ToyShop",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\",
+      "BasePath": "_content/ToyShop",
+      "RelativePath": "clients/index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "fivlsoyhmu",
+      "Integrity": "x+7cxAxWTH5rWsif7BGyLT2MdG6W+mq3bw+Fa3HXcXo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\clients\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\index.html",
+      "SourceId": "ToyShop",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\",
+      "BasePath": "_content/ToyShop",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "6ys0q05aql",
+      "Integrity": "jrziIyt97KAkQrod4dQLHIJGtRbp05BznYjPE8oeTMo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\orders\\create.html",
+      "SourceId": "ToyShop",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\",
+      "BasePath": "_content/ToyShop",
+      "RelativePath": "orders/create#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "nl4y8o9qhv",
+      "Integrity": "NTw0On6w1NaALxEJIqid3mDpH6Xh6wsPAcK9rpD0NJY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\orders\\create.html"
+    },
+    {
+      "Identity": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\orders\\index.html",
+      "SourceId": "ToyShop",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\",
+      "BasePath": "_content/ToyShop",
+      "RelativePath": "orders/index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4zbfy4l0ae",
+      "Integrity": "YCxLG8bCQOJGohzY6pKblsepUa7o5s6V5Yky8A2YF4c=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\orders\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\orders\\status.html",
+      "SourceId": "ToyShop",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\",
+      "BasePath": "_content/ToyShop",
+      "RelativePath": "orders/status#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "c1ode90afk",
+      "Integrity": "EDPSMa5jvlbC6BIz3tQriRJCHB2e0b0w+dy6qkZ7vPg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\orders\\status.html"
+    },
+    {
+      "Identity": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\styles.css",
+      "SourceId": "ToyShop",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\",
+      "BasePath": "_content/ToyShop",
+      "RelativePath": "styles#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5ry9go50az",
+      "Integrity": "zyc+6AtsVR/l/Dkew2g21eF5zulssFtEwdnfs7VBrZc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\styles.css"
+    },
+    {
+      "Identity": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\toys\\create.html",
+      "SourceId": "ToyShop",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\",
+      "BasePath": "_content/ToyShop",
+      "RelativePath": "toys/create#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ljhxpsfmg3",
+      "Integrity": "7w8mIi6QFvaZ4XJVqrLQmppbvGE7rDN1W5Js81a/8J8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\toys\\create.html"
+    },
+    {
+      "Identity": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\toys\\edit.html",
+      "SourceId": "ToyShop",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\",
+      "BasePath": "_content/ToyShop",
+      "RelativePath": "toys/edit#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "zrwkgzvawo",
+      "Integrity": "786ePjd9A5kSEW/QjitTNJkRbqY4S4uuGlGo6b5ap/w=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\toys\\edit.html"
+    },
+    {
+      "Identity": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\toys\\index.html",
+      "SourceId": "ToyShop",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\",
+      "BasePath": "_content/ToyShop",
+      "RelativePath": "toys/index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2lzqvswezl",
+      "Integrity": "piWIBLT++VVn6LCxDBXLRG5fJK6Mby9rpzXy3LxRQLA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\toys\\index.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "clients/create.9jimxys2ue.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\clients\\create.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4071"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"VdC/ANT9flc7yOVUcjvUAuGOIjHdTLlYfuRwn4Da7lo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9jimxys2ue"
+        },
+        {
+          "Name": "label",
+          "Value": "clients/create.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-VdC/ANT9flc7yOVUcjvUAuGOIjHdTLlYfuRwn4Da7lo="
+        }
+      ]
+    },
+    {
+      "Route": "clients/create.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\clients\\create.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4071"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"VdC/ANT9flc7yOVUcjvUAuGOIjHdTLlYfuRwn4Da7lo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-VdC/ANT9flc7yOVUcjvUAuGOIjHdTLlYfuRwn4Da7lo="
+        }
+      ]
+    },
+    {
+      "Route": "clients/edit.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\clients\\edit.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3378"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"R8ql1vtcmvp+2E1SF4o8CLhoJn50X3UFuzfgIRacp04=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-R8ql1vtcmvp+2E1SF4o8CLhoJn50X3UFuzfgIRacp04="
+        }
+      ]
+    },
+    {
+      "Route": "clients/edit.j1pizesje4.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\clients\\edit.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3378"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"R8ql1vtcmvp+2E1SF4o8CLhoJn50X3UFuzfgIRacp04=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "j1pizesje4"
+        },
+        {
+          "Name": "label",
+          "Value": "clients/edit.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-R8ql1vtcmvp+2E1SF4o8CLhoJn50X3UFuzfgIRacp04="
+        }
+      ]
+    },
+    {
+      "Route": "clients/index.fivlsoyhmu.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\clients\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4883"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"x+7cxAxWTH5rWsif7BGyLT2MdG6W+mq3bw+Fa3HXcXo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fivlsoyhmu"
+        },
+        {
+          "Name": "label",
+          "Value": "clients/index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-x+7cxAxWTH5rWsif7BGyLT2MdG6W+mq3bw+Fa3HXcXo="
+        }
+      ]
+    },
+    {
+      "Route": "clients/index.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\clients\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4883"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"x+7cxAxWTH5rWsif7BGyLT2MdG6W+mq3bw+Fa3HXcXo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-x+7cxAxWTH5rWsif7BGyLT2MdG6W+mq3bw+Fa3HXcXo="
+        }
+      ]
+    },
+    {
+      "Route": "index.6ys0q05aql.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5284"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jrziIyt97KAkQrod4dQLHIJGtRbp05BznYjPE8oeTMo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6ys0q05aql"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jrziIyt97KAkQrod4dQLHIJGtRbp05BznYjPE8oeTMo="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5284"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jrziIyt97KAkQrod4dQLHIJGtRbp05BznYjPE8oeTMo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jrziIyt97KAkQrod4dQLHIJGtRbp05BznYjPE8oeTMo="
+        }
+      ]
+    },
+    {
+      "Route": "orders/create.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\orders\\create.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5142"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"NTw0On6w1NaALxEJIqid3mDpH6Xh6wsPAcK9rpD0NJY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-NTw0On6w1NaALxEJIqid3mDpH6Xh6wsPAcK9rpD0NJY="
+        }
+      ]
+    },
+    {
+      "Route": "orders/create.nl4y8o9qhv.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\orders\\create.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5142"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"NTw0On6w1NaALxEJIqid3mDpH6Xh6wsPAcK9rpD0NJY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nl4y8o9qhv"
+        },
+        {
+          "Name": "label",
+          "Value": "orders/create.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-NTw0On6w1NaALxEJIqid3mDpH6Xh6wsPAcK9rpD0NJY="
+        }
+      ]
+    },
+    {
+      "Route": "orders/index.4zbfy4l0ae.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\orders\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7008"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YCxLG8bCQOJGohzY6pKblsepUa7o5s6V5Yky8A2YF4c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4zbfy4l0ae"
+        },
+        {
+          "Name": "label",
+          "Value": "orders/index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-YCxLG8bCQOJGohzY6pKblsepUa7o5s6V5Yky8A2YF4c="
+        }
+      ]
+    },
+    {
+      "Route": "orders/index.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\orders\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7008"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YCxLG8bCQOJGohzY6pKblsepUa7o5s6V5Yky8A2YF4c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-YCxLG8bCQOJGohzY6pKblsepUa7o5s6V5Yky8A2YF4c="
+        }
+      ]
+    },
+    {
+      "Route": "orders/status.c1ode90afk.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\orders\\status.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2575"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EDPSMa5jvlbC6BIz3tQriRJCHB2e0b0w+dy6qkZ7vPg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "c1ode90afk"
+        },
+        {
+          "Name": "label",
+          "Value": "orders/status.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-EDPSMa5jvlbC6BIz3tQriRJCHB2e0b0w+dy6qkZ7vPg="
+        }
+      ]
+    },
+    {
+      "Route": "orders/status.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\orders\\status.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2575"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EDPSMa5jvlbC6BIz3tQriRJCHB2e0b0w+dy6qkZ7vPg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-EDPSMa5jvlbC6BIz3tQriRJCHB2e0b0w+dy6qkZ7vPg="
+        }
+      ]
+    },
+    {
+      "Route": "styles.5ry9go50az.css",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1878"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zyc+6AtsVR/l/Dkew2g21eF5zulssFtEwdnfs7VBrZc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ry9go50az"
+        },
+        {
+          "Name": "label",
+          "Value": "styles.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zyc+6AtsVR/l/Dkew2g21eF5zulssFtEwdnfs7VBrZc="
+        }
+      ]
+    },
+    {
+      "Route": "styles.css",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1878"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zyc+6AtsVR/l/Dkew2g21eF5zulssFtEwdnfs7VBrZc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zyc+6AtsVR/l/Dkew2g21eF5zulssFtEwdnfs7VBrZc="
+        }
+      ]
+    },
+    {
+      "Route": "toys/create.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\toys\\create.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3549"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7w8mIi6QFvaZ4XJVqrLQmppbvGE7rDN1W5Js81a/8J8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7w8mIi6QFvaZ4XJVqrLQmppbvGE7rDN1W5Js81a/8J8="
+        }
+      ]
+    },
+    {
+      "Route": "toys/create.ljhxpsfmg3.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\toys\\create.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3549"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7w8mIi6QFvaZ4XJVqrLQmppbvGE7rDN1W5Js81a/8J8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ljhxpsfmg3"
+        },
+        {
+          "Name": "label",
+          "Value": "toys/create.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7w8mIi6QFvaZ4XJVqrLQmppbvGE7rDN1W5Js81a/8J8="
+        }
+      ]
+    },
+    {
+      "Route": "toys/edit.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\toys\\edit.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3110"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"786ePjd9A5kSEW/QjitTNJkRbqY4S4uuGlGo6b5ap/w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-786ePjd9A5kSEW/QjitTNJkRbqY4S4uuGlGo6b5ap/w="
+        }
+      ]
+    },
+    {
+      "Route": "toys/edit.zrwkgzvawo.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\toys\\edit.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3110"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"786ePjd9A5kSEW/QjitTNJkRbqY4S4uuGlGo6b5ap/w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zrwkgzvawo"
+        },
+        {
+          "Name": "label",
+          "Value": "toys/edit.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-786ePjd9A5kSEW/QjitTNJkRbqY4S4uuGlGo6b5ap/w="
+        }
+      ]
+    },
+    {
+      "Route": "toys/index.2lzqvswezl.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\toys\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5221"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"piWIBLT++VVn6LCxDBXLRG5fJK6Mby9rpzXy3LxRQLA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2lzqvswezl"
+        },
+        {
+          "Name": "label",
+          "Value": "toys/index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-piWIBLT++VVn6LCxDBXLRG5fJK6Mby9rpzXy3LxRQLA="
+        }
+      ]
+    },
+    {
+      "Route": "toys/index.html",
+      "AssetFile": "C:\\Users\\eremy\\source\\repos\\ToyShop\\ToyShop\\wwwroot\\toys\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5221"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"piWIBLT++VVn6LCxDBXLRG5fJK6Mby9rpzXy3LxRQLA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 03 Feb 2026 14:57:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-piWIBLT++VVn6LCxDBXLRG5fJK6Mby9rpzXy3LxRQLA="
+        }
+      ]
+    }
+  ]
+}

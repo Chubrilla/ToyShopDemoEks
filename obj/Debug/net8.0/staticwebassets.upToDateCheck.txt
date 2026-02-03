@@ -1,0 +1,11 @@
+wwwroot\clients\create.html
+wwwroot\clients\edit.html
+wwwroot\clients\index.html
+wwwroot\index.html
+wwwroot\orders\create.html
+wwwroot\orders\index.html
+wwwroot\orders\status.html
+wwwroot\styles.css
+wwwroot\toys\create.html
+wwwroot\toys\edit.html
+wwwroot\toys\index.html
